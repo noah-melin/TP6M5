@@ -35,7 +35,8 @@ async def read_index():
 def get_api_status():
     status_possibles = ["En Ligne", "Hors Ligne"]
     statut_aleatoire_srv01 = random.choice(status_possibles)
-    return {"srv01": statut_aleatoire_srv01, "cam01": "Éteinte"}
+    statut_aleatoire_cam01 = random.choice(status_possibles)
+    return {"srv01": statut_aleatoire_srv01, "cam01": statut_aleatoire_cam01}
 
 # --- 5. Montage des fichiers statiques ---
 # INDISPENSABLE : permet de charger le CSS et le JS (ex: main.js)
